@@ -86,12 +86,12 @@ const FiveBerData =
         "RTA": 944666
       },
       {
-        "date-time": "2020-07-27T11:00:00Z",
-        "RTA": 912183
+        "date-time": "2020-07-27T10:30:00Z",
+        "RTA": 940100
       },
       {
-        "date-time": "2020-07-27T12:00:00Z",
-        "RTA": 940100
+        "date-time": "2020-07-27T11:00:00Z",
+        "RTA": 912183
       }
     ],
     "Zelo101": [
@@ -1130,6 +1130,18 @@ const FiveBerData =
       {
         "date-time": "2026-10-28T12:53:44Z",
         "RTA": 891917
+      },
+      {
+        "date-time": "2026-11-21T04:14:06Z",
+        "RTA": 885933
+      },
+      {
+        "date-time": "2026-11-22T13:58:05Z",
+        "RTA": 852467
+      },
+      {
+        "date-time": "2026-12-01T13:41:04Z",
+        "RTA": 837633
       }
     ],
     "Yariktopikser": [
@@ -1155,8 +1167,22 @@ const FiveBerData =
         "date-time": "2026-10-22T04:51:53Z",
         "RTA": 850900
       }
+    ],
+    "AstroNomic_Time": [
+      {
+        "date-time": "2026-12-01T02:09:15Z",
+        "RTA": 917933
+      },
+      {
+        "date-time": "2026-12-01T21:11:42Z",
+        "RTA": 771833
+      },
+      {
+        "date-time": "2026-12-06T20:40:38Z",
+        "RTA": 650000
+      }
     ]
- };
+  };
 
 const ErasData = [
 	["2018-11-02",'Meester\'s Era', 'red', 'black'],//MUST START WITH 2018-11-02 OR THE CODE WILL BREAK
