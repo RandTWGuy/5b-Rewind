@@ -13,6 +13,10 @@ TODO (ranked in order of importance and ease):
 
 - Auto-update once all imgs have been pre-loaded.
 
+2026-12-25:
+Work Time: 0.5hrs
+- Updated all data, up to date as of today, from 5bread.
+
 2026-11-19:
 Work Time: 1hr
 - Changed data structure from nested arrays to json/obj. Massive readability improvement? idk.
